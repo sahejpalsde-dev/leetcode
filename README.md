@@ -253,6 +253,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/sahejpalsde-dev/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sahejpalsde-dev/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/sahejpalsde-dev/leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/sahejpalsde-dev/leetcode/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/sahejpalsde-dev/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/sahejpalsde-dev/leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sahejpalsde-dev/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -681,4 +682,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sahejpalsde-dev/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sahejpalsde-dev/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
